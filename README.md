@@ -4,7 +4,7 @@
 
 Building applications, solving problems, and continuously exploring new technologies.
 
-\<p align="left">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00BFFF&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL;Exploring+DevOps+%26+Cloud;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=00BFFF\&width=600\&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL;Exploring+DevOps+%26+Cloud;Always+Learning+and+Building)" alt="Typing SVG"/> \</p>
+<p align="left">   <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00BFFF&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL;Exploring+DevOps+%26+Cloud;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=00BFFF\&width=600\&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL;Exploring+DevOps+%26+Cloud;Always+Learning+and+Building)" alt="Typing SVG"/> </p>
 
 ---
 
@@ -25,23 +25,23 @@ Building applications, solving problems, and continuously exploring new technolo
 
 ### 💻 Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,cpp,python,javascript](https://skillicons.dev/icons?i=java,cpp,python,javascript)" alt="Programming Languages"/> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=java,cpp,python,javascript](https://skillicons.dev/icons?i=java,cpp,python,javascript)" alt="Programming Languages"/> </p>
 
 ### ⚙️ Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=spring,hibernate,maven](https://skillicons.dev/icons?i=spring,hibernate,maven)" alt="Backend Technologies"/> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=spring,hibernate,maven](https://skillicons.dev/icons?i=spring,hibernate,maven)" alt="Backend Technologies"/> \</p>
 
 ### 🎨 Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" alt="Frontend Technologies"/> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" alt="Frontend Technologies"/> \</p>
 
 ### 🗄️ Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb](https://skillicons.dev/icons?i=mysql,postgres,mongodb)" alt="Databases"/> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb](https://skillicons.dev/icons?i=mysql,postgres,mongodb)" alt="Databases"/> \</p>
 
 ### 🔧 Tools & DevOps Learning
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,docker,linux,aws,jenkins](https://skillicons.dev/icons?i=git,github,postman,docker,linux,aws,jenkins)" alt="Tools and DevOps"/> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=git,github,postman,docker,linux,aws,jenkins](https://skillicons.dev/icons?i=git,github,postman,docker,linux,aws,jenkins)" alt="Tools and DevOps"/> \</p>
 
 ---
 
@@ -114,30 +114,30 @@ Practice applications developed while strengthening Java Full Stack skills.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=singhaditya032&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=singhaditya032\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=singhaditya032&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=singhaditya032\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+<p align="center">
+&#x20; <img height="165" src="[https://github-readme-stats.vercel.app/api?username=singhaditya032&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=singhaditya032\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/>
+&#x20; <img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=singhaditya032&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=singhaditya032\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
+</p>
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://streak-stats.demolab.com?user=singhaditya032&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=singhaditya032\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
-\</p>
+<p align="center">
+&#x20; <img width="95%" src="[https://streak-stats.demolab.com?user=singhaditya032&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=singhaditya032\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=singhaditya032&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=singhaditya032\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub Trophies"/>
-\</p>
+<p align="center">
+&#x20; <img src="[https://github-profile-trophy.vercel.app/?username=singhaditya032&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=singhaditya032\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub Trophies"/>
+</p>
 
 ---
 
 ## 📈 Contribution Graph
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=singhaditya032&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=singhaditya032\&theme=tokyo-night\&hide_border=true)" width="95%" alt="GitHub Contribution Graph"/>
-\</p>
+<p align="center">
+&#x20; <img src="[https://github-readme-activity-graph.vercel.app/graph?username=singhaditya032&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=singhaditya032\&theme=tokyo-night\&hide_border=true)" width="95%" alt="GitHub Contribution Graph"/>
+</p>
 
 ---
 
@@ -155,17 +155,17 @@ Practice applications developed while strengthening Java Full Stack skills.
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/singhaditya032](https://github.com/singhaditya032)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/aditya-singh0325/](https://www.linkedin.com/in/aditya-singh0325/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:singhaditya0325\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+&#x20; <a href="[https://github.com/singhaditya032](https://github.com/singhaditya032)">
+&#x20;   <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; </a>
+&#x20; <a href="[https://www.linkedin.com/in/aditya-singh0325/](https://www.linkedin.com/in/aditya-singh0325/)">
+&#x20;   <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; </a>
+&#x20; <a href="mailto\:singhaditya0325\@gmail.com">
+&#x20;   <img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>
+&#x20; </a>
+</p>
 
 ---
 
@@ -175,10 +175,10 @@ Practice applications developed while strengthening Java Full Stack skills.
 
 ---
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile! ⭐\</b>
-&#x20; \<br/>
+<p align="center">
+&#x20; <b>Thanks for visiting my profile! ⭐\</b>
+&#x20; <br/>
 &#x20; Let's connect, collaborate, and build something amazing.
-&#x20; \<br/>\<br/>
-&#x20; \<b>Happy Coding! 🚀\</b>
+&#x20; <br/>\<br/>
+&#x20; <b>Happy Coding! 🚀\</b>
 \</p>
