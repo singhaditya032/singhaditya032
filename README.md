@@ -135,12 +135,13 @@ Practice applications developed while strengthening Java Full Stack skills.
   <img width="95%" src="https://streak-stats.demolab.com?user=singhaditya032&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
+
 ---
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=singhaditya032&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
+  <img src="https://gitshine.com/trophy?username=singhaditya032&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
 </p>
 
 ---
@@ -148,10 +149,11 @@ Practice applications developed while strengthening Java Full Stack skills.
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=singhaditya032&theme=tokyo-night&hide_border=true" width="95%" alt="GitHub Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=singhaditya032&theme=tokyo-night&hide_border=true" width="95%" alt="GitHub Contribution Graph"/>
 </p>
 
 ---
+
 
 ## 🎯 Currently Learning
 
